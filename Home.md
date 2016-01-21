@@ -1,3 +1,6 @@
 Welcome to the astropy-integration wiki!
 
-This is the main place for recording thoughts on where Astropy and LSST synergies can be explored.
+This is the main place for recording thoughts on where Astropy and LSST synergies can be explored. The aim of this work is to write a document explaining the overlaps in functionality with Astropy and LSST and areas where there are synergies. Additionally we aim to propose different scenarios for integrating Astropy into the LSST software.
+
+* [Astropy/LSST functionality comparison](comparison)
+* [Integration options](options)
