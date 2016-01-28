@@ -1,0 +1,1 @@
+Astropy provides an extensive set of time libraries in the form of `astropy.time`, which uses the ERFA library. LSST time routines are written in C++ in the `daf_base` package (`lsst.daf.base.DateTime`).
