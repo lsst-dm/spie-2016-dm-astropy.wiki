@@ -17,3 +17,5 @@ In this scheme there are no changes made to any of the LSST software stack to in
 ### Allow Astropy as required
 
 Make no changes to our codebase or policies but approve use of Astropy in the LSST codebase when justified through feature availability and approved by code review. Preference would still be given to using native LSST classes where they exist. An obvious first step is to switch LSST from `pyfits` to `astropy.io.fits`. This is an evolutionary approach that would be driven by needs as they arise during development but not requiring any integration of LSST into the Astropy community.
+
+*[SDQA]: Science Data Quality Assessment
