@@ -21,4 +21,4 @@ AFW has the following functionality not found in core Astropy
 Astropy has the following useful functionality not found in LSST:
 
 * [Quantities and Units](Quantity-and-Units)
-
+* [Modeling](Modeling and Fitting)
