@@ -1,1 +1,3 @@
 Astropy provides an extensive set of time libraries in the form of `astropy.time`, which uses the ERFA library. LSST time routines are written in C++ in the `daf_base` package (`lsst.daf.base.DateTime`).
+
+An experimental implementation of the C++ layer using `astropy.time` can be found on the [u/timj/call-python branch](https://github.com/lsst/daf_base/tree/u/timj/call-python) of `daf_base` using a python layer from the LSST [python experiments repository](https://github.com/lsst-dm/python-experiments). This demonstrated that it is possible to replace a LSST C++ class with calls to Astropy.
