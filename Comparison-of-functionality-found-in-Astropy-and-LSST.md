@@ -7,6 +7,7 @@ Astropy and AFW overlaps:
 * [Time](Time)
 * [World Coordinates](World-Coordinate-Systems)
 * [Images and Exposures](Exposures)
+* [File I/O](Files)
 
 Functionality found in Astropy affiliated packages and LSST:
 
