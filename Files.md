@@ -1,0 +1,1 @@
+We use `pyfits` in some places in the butler that should be replaced with `astropy.io.fits`. We also use `cfitsio`
