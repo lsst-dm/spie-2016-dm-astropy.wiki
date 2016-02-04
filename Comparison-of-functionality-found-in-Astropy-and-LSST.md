@@ -2,7 +2,7 @@ The main areas of overlap are generally between Astropy core and AFW.
 
 Astropy and AFW overlaps:
 
-* [Tables](Tables)
+* [Tables](Tables) - Jim Bosch
 * [Coordinates](Coordinates) - Tim Jenness
 * [Time](Time) - Tim Jenness
 * [World Coordinates](World-Coordinate-Systems) - John Parejko
