@@ -1,0 +1,1 @@
+Sky coordinates are used to specify a position on the sky, optionally with an epoch and observer location.
