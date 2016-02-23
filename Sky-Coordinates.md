@@ -1,11 +1,13 @@
 Sky coordinates are used to specify a position on the sky, optionally with an epoch and observer location.
 
 LSST coordinates are handled in the `lsst.afw.coord` class and are implemented in C++.
-Supported coordinate systems are ICRS, FK5, Galactic, Ecliptic and Topocentric and coordinates can be converted between those systems so long as appropriate additional information such as observer location and epoch are provided where appropriate.
+Supported coordinate systems are ICRS, FK5, Galactic, Ecliptic and Topocentric, and coordinates can be converted between those systems so long as appropriate additional information such as observer location and epoch are provided where appropriate.
 No external libraries are used and all transformations are implemented in the LSST code base.
 Outside of tests for the class itself, a simple search indicates that all LSST code currently uses ICRS apart from one line in a mapper in `obs_lsstSim` that uses FK5 to correct some older simulation data.
 
-Astropy coordinates (`astropy.coordinates`) are significantly more advanced in terms of supported systems and the key transformations are implemented using the ERFA library (derived from the IAU SOFA reference library).
+Astropy coordinates (`astropy.coordinates`) are significantly more advanced in
+terms of supported systems and the key transformations are implemented using
+the ERFA library (a derived BSD-licensed version of the IAU SOFA reference library).
 Astropy can also handle bulk conversions using numpy arrays as inputs and outputs.
 The class is defined in Python and so can not be called from C++ directly.
 
