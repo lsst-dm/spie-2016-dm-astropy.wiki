@@ -12,7 +12,9 @@ Astropy can also handle bulk conversions using numpy arrays as inputs and output
 The class is defined in Python and so can not be called from C++ directly.
 
 A comparison of the AFW transformations with other coordinate packages has been done and is shown in the following table.
-There are disagreements of approximately 0.25 arcsec between Astropy Galactic coordinates and LSST Galactic coordinates.
+There are disagreements of approximately 0.25 arcsec between Astropy Galactic coordinates and LSST Galactic coordinates. 
+
+Note that the disagreement above is *probably* due to the ambiguity in the definition of Galactic coordinates - i.e., should the E-terms of abberration be included, other subtle FK4<->FK5 definitional distinctions, etc.
 
 <table align="center">
 <tr><th width="80">
