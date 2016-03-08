@@ -6,7 +6,7 @@ The units package has been originally ported from
 [pynbody's unit
 module](https://github.com/pynbody/pynbody/blob/master/pynbody/units.py), and
 there has been some discussion in the community to release astropy.units
-as a standalone package that could be useful for other people outside
+as a standalone package that could be useful for people outside
 astronomy.
 
 An example notebook: https://github.com/spacetelescope/AAS2016/blob/master/notebooks/aas2016_Units.ipynb
