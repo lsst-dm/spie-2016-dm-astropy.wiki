@@ -1,3 +1,5 @@
 The `astropy.wcs` and `lsst.afw.wcs` packages both rely on the `wcslib` library for handling the WCS written into FITS headers using the FITS-WCS standard and common conventions (SIP and TPV). LSST requires more sophisticated WCS support able to make use of composable mappings. It is highly unlikely that we would spend effort migrating LSST WCS code to Astropy WCS. More likely (under investigation) would be to adopt either STScI's [`gWCS`](http://gwcs.readthedocs.org) package or the Starlink [`pyast`](https://github.com/timj/starlink-pyast) package.
 
 The choice of those two packages rests on long term supportability and whether we require WCS transformations to be done in C++.
+
+AST currently supports more features (e.g. chained mapping simplification) than gWCS, but gWCS has built-in fitting functionality. gWCS is entirely python, while AST is "object oriented" C. AST is currently in use by a number of projects, while gWCS is mostly still under development for JWST.
