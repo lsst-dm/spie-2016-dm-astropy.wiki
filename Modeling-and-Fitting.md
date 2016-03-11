@@ -1,0 +1,1 @@
+Astropy's gWCS system, now under development, uses astropy.modeling to describe and fit distortion models.
