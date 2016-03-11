@@ -3,3 +3,5 @@ The `astropy.wcs` and `lsst.afw.wcs` packages both rely on the `wcslib` library 
 The choice of those two packages rests on long term supportability and whether we require WCS transformations to be done in C++.
 
 AST currently supports more features (e.g. chained mapping simplification) than gWCS, but gWCS has built-in fitting functionality. gWCS is entirely python, while AST is "object oriented" C. AST is currently in use by a number of projects, while gWCS is mostly still under development for JWST.
+
+A critical point, whichever library we chose to go with, is a persistence format that has support outside of LSST. Options might include ['ASDF'](http://asdf-standard.readthedocs.org/en/latest/) (used by gWCS and written to FITS files as a blob) or IVOA's ['STC2'](http://wiki.ivoa.net/twiki/bin/view/IVOA/STC2) (still under development).
