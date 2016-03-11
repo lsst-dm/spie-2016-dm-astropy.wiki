@@ -1,1 +1,1 @@
-We use `pyfits` in some places in the butler that should be replaced with `astropy.io.fits`. We also use `cfitsio`: it may be worth investigating places where further use of cfitsio could provide a significant speedup in persisting data.
+We use `pyfits` in some places in the butler that should be replaced with `astropy.io.fits`. We also use `cfitsio`: it may be worth investigating places where further use of cfitsio could provide a significant speedup in (un)persisting data.
