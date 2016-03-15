@@ -1,5 +1,14 @@
 
 * How can we make Astropy and LSST C++ co-exist?
+    - For example Footprints library? C++ affiliate package using Cython with Astropy Python interface.
+    - Should LSST have a C++ dict class? Maybe wrapped around libpython (but what about the GIL)? Does our C++ need to be standalone?
 * How can we investigate performance implications and mitigations?
+    - ensure that our approach does not preclude performance enhancements later (e.g. via Cython nogil).
 * Which of the integration options should we focus on?
 * How can we demonstrate that we can migrate to Astropy within the constraints of MREFC?
+* Handling bit columns in tables. Do we just expand them into boolean columns.
+* Can we efficiently make QTables from AFW Tables?
+* How easy is it to make NDData subclass that uses bit masks not boolean mask?
+    - Does NDData track PARENT vs LOCAL (PIXEL vs GRID in Starlink-speak).
+* Discuss region handling? Masks vs STC-S region specifications?
+* Modeling vs LSST fitting? Can we have a modeling demo? Is modeling fast enough if it calls into C++ repeatable.
