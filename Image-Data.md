@@ -1,0 +1,1 @@
+Astropy bases all array data on numpy and LSST uses the C++ ndarray package which looks like numpy when used from Python. All LSST image data is represented by an `Image` class that includes some additional support routines on top of those provided by numpy, such as methods for FITS I/O and scaling. The Astropy equivalent would probably require an Image implementation of NDData.
