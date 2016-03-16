@@ -1,1 +1,3 @@
 We use `pyfits` in some places in the butler that should be replaced with `astropy.io.fits`. We also use `cfitsio`: it may be worth investigating places where further use of cfitsio could provide a significant speedup in (un)persisting data.
+
+All file I/O at LSST is meant to be mediated by the "butler" which has plugins for different file types. The butler converts data files to python (C++ in many cases) objects that completely represent the file and the butler can persist those objects to disk. An LSST developer is not meant to know the format of the persisted files.
