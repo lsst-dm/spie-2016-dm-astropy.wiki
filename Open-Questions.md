@@ -12,5 +12,4 @@
     - Does NDData track PARENT vs LOCAL (PIXEL vs GRID in Starlink-speak).
     - What happens if NDData eventually mandates gWCS for WCS? Would it be possible to define an interface for the WCS methods required by NDData thereby allowing pluggable WCS?
 * Discuss region handling? Masks vs STC-S region specifications?
-* Modeling vs LSST fitting? Can we have a modeling demo? Is modeling fast enough if it calls into C++ repeatable.
-* Region handling interoperability using STC-S?
+* Modeling vs LSST fitting? Can we have a modeling demo? Is modeling fast enough if it calls into C++ repeatably versus being done entirely in C++?
