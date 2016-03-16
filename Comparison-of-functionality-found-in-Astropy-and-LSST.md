@@ -9,6 +9,7 @@ Astropy and AFW overlaps:
 * [Images](Image Data)
 * [Exposures](Exposures)
 * [File I/O](Files)
+* [Math](Math)
 
 Functionality found in Astropy affiliated packages and LSST:
 
@@ -18,7 +19,6 @@ Functionality found in Astropy affiliated packages and LSST:
 AFW has the following functionality not found in core Astropy
 
 * [Regions](Regions)
-* [Math](Math)
 * [Camera Geometry](Camera-Geometry)
 
 Astropy has the following useful functionality not found in LSST:
