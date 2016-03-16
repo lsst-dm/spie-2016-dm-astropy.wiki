@@ -13,6 +13,7 @@ Astropy and AFW overlaps:
 Functionality found in Astropy affiliated packages and LSST:
 
 * [Detection](Detection)
+* [Instrument Signature Removal](Instrument-Signature-Removal)
 
 AFW has the following functionality not found in core Astropy
 
