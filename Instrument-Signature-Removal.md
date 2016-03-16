@@ -1,0 +1,1 @@
+LSST has an `ip_isr` package for doing instrument signature removal. There is an Astropy affiliated package called `ccdproc` based loosely on IRAF: http://ccdproc.readthedocs.org/en/latest/
