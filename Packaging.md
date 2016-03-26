@@ -1,3 +1,3 @@
 
-* Pim demonstrates cython working beautifully with C++
-* @eteq strongly supportive of `python setup.py build` and standardized testing.
+* Pim demonstrates cython working beautifully with C++.
+* @eteq strongly supportive of `python setup.py build` and standardized testing. Does not feel that we have to migrate LSST package template to Astropy affiliate template but worth having a look to see how much it would be to support C++ cython.
