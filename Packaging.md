@@ -5,3 +5,4 @@
 * @mjuric stating that there should be option of LSST packages installing into standard tree (unversioned). In favor of dynamically generating `setup.py` using `scons`. Still needs EUPS installer to work.
 * @mjuric suggesting that EUPS on pypi is doable (with `python setup.py install`). Need to think about whether we could switch to `conda`.
 * @eteq advocates Astropy helpers that help with testing and doc generation.
+* Christoph Deil worries about dependency tracking of source code in python setup.py (when to rebuild when a file changes) and whether setuptools can do parallel builds. He suggests setup.py using scons... (whereupon we end up with a setup.py that imports eups and scons).
