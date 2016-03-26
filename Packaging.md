@@ -4,3 +4,4 @@
 * @eteq strongly supportive of `python setup.py build`, Sphinx docs and standardized testing (pytest but he thinks even `unittest` is a step too far). Does not feel that we have to migrate LSST package template to Astropy affiliate template but worth having a look to see how much it would be to support C++ cython.
 * @mjuric stating that there should be option of LSST packages installing into standard tree (unversioned). In favor of dynamically generating `setup.py` using `scons`. Still needs EUPS installer to work.
 * @mjuric suggesting that EUPS on pypi is doable (with `python setup.py install`). Need to think about whether we could switch to `conda`.
+* @eteq advocates Astropy helpers that help with testing and doc generation.
