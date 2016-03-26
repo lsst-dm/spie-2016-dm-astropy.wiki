@@ -6,3 +6,4 @@ This is the main place for recording thoughts on where Astropy and LSST synergie
 * [Performance Comparisons](Performance-Comparisons)
 * [Integration options](Integration-Options)
 * [Questions for Workshop](Open-Questions)
+* [Astropy Workshop Notes](Workshop-Notes)
