@@ -14,7 +14,7 @@ Image has mask plane (could be fancy object with more than 64 bits)
 Image has no metadata.
 Image is transposed compared to Numpy.
 
-# Doing math on masked images
+## Doing math on masked images
 
 What does `nd1 + nd2` mean?
 What does `nd1.mi + nd2.mi` mean?
