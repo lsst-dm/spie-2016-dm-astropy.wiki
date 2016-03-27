@@ -28,7 +28,7 @@ Current design uses table records for both a Source-container (and hence Footpri
 
 1. Iterate over Sources, (logically) add columns for outputs from measurements.  At present, measurement must inform earlier stages of its schema so it can be given a table with blank columns to fill.
 
-Currently accessed in poth Python and C++ (depending on plugin), one row at a time.
+Currently accessed in both Python and C++ (depending on plugin), one row at a time.
 
 In the future, we'll need save outputs that consist of a nested table of Monte Carlo samples for each object.
 
