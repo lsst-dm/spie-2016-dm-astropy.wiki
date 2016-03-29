@@ -17,4 +17,4 @@ In addition, Russell will submit proper feedback about the following aspects Ast
   - length of arc = sqrt(delta-long^2 + delta-lat^2)
   - angle from long to arc at starting point = atan2(delta-lat, delta-long)
 
-See also https://github.com/lsst-dm/astropy-integration/wiki/Sky-Coordinates
+See also the [discussion on Sky Coordinates](Sky-Coordinates).
